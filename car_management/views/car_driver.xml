@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Action -->
+    <record id="action_car_driver" model="ir.actions.act_window">
+        <field name="name">Drivers</field>
+        <field name="res_model">car.driver</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_car_driver_form" model="ir.ui.view">
+        <field name="name">car.driver.form</field>
+        <field name="model">car.driver</field>
+        <field name="arch" type="xml">
+            <form string="Driver Details">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="license_no"/>
+                        <field name="phone"/>
+                        <field name="assigned_car_id"/>
+                        <field name="is_available"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <!-- Tree View -->
+    <record id="view_car_driver_tree" model="ir.ui.view">
+        <field name="name">car.driver.tree</field>
+        <field name="model">car.driver</field>
+        <field name="arch" type="xml">
+            <tree string="Drivers">
+                <field name="name"/>
+                <field name="license_no"/>
+                <field name="phone"/>
+                <field name="assigned_car_id"/>
+                <field name="is_available"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Menu Item -->
+    <menuitem id="menu_car_driver"
+              name="Drivers"
+              parent="car_menu_root"
+              action="action_car_driver"
+              sequence="20"/>
+</odoo>

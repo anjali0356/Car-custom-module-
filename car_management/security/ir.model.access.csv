@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_car_info_user,Car Info User Access,model_car_info,,1,1,1,1
+access_car_maintenance_user,Car Maintenance User Access,model_car_maintenance,,1,1,1,1
